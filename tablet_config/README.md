@@ -2,7 +2,7 @@
 
 ## Why This Exists
 
-Tools like [`lemonxah/drawing_tablet`](https://github.com/lemonxah/drawing_tablet) and **Weylus** turn an Android tablet (e.g., a Samsung Galaxy Tab with S Pen) into a drawing tablet on Linux by creating a virtual `uinput` stylus device.
+Tools like [`Zetpen`](https://github.com/lemonxah/zestpen) and **Weylus** turn an Android tablet (e.g., a Samsung Galaxy Tab with S Pen) into a drawing tablet on Linux by creating a virtual `uinput` stylus device.
 
 On **GNOME Wayland** with multiple monitors, this runs into two common issues:
 1. By default, GNOME maps the virtual tablet across **all monitors combined** instead of just the single monitor you're drawing on.
